@@ -426,7 +426,7 @@ This defines 3 extensions:
 - Bytes 39–40: SIU (Satellites In Use)
 - Bytes 41–43: ENL (Engine Noise Level)
 
-> **Note:** FXA is the only mandatory extension (as of AL3). ENL is mandatory if any engine is fitted to the aircraft. ENL must follow FXA and SIU in the I record if those are recorded.
+> **Note:** FXA is the only mandatory extension (as of AL3). ENL is mandatory if any engine is fitted to the aircraft. ENL must follow FXA and SIU in the I record if those are recorded. When the Fix Valid flag is V, FXA should be 999.
 
 -----
 
@@ -539,7 +539,7 @@ B H H M M S S D D M M m m m N D D D M M m m m E V P P P P P G G G G G e x t e n 
 |`V`  |2D GNSS fix or data not valid for IGC purposes|
 
 
-> **Note on GNSS altitude:** Where GNSS altitude is unavailable (2D fix), it shall be recorded as `00000`.
+> **Note on GNSS altitude:** Where GNSS altitude is unavailable (2D fix), it shall be recorded as `00000`. When the Fix Valid flag is V, FXA should be 999.
 
 **Example B record (with FXA, SIU, ENL extensions):**
 
